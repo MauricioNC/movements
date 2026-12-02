@@ -67,6 +67,7 @@ export default class extends Controller {
         { data: "rfc" },
         { data: "nombre" },
         { data: "fecha_inicio" },
+        { data: "tipo_empleado" },
         { data: "desc_puesto" },
         { data: "clave_presupuestal" },
         { data: "adscripcion" }

@@ -3,6 +3,7 @@ class MovementsController < ApplicationController
     "rfc": "rfc",
     "nombre": "name",
     "fecha_inicio": "start_date",
+    "tipo_empleado": "place_type",
     "desc_puesto": "position_desc",
     "clave_presupuestal": "budget_key",
     "adscripcion": "adscription",
@@ -36,6 +37,7 @@ class MovementsController < ApplicationController
           rfc: movement.rfc,
           nombre: movement.name,
           fecha_inicio: movement.start_date&.strftime("%d/%m/%Y"),
+          tipo_empleado: movement.place_type,
           desc_puesto: movement.position_desc,
           clave_presupuestal: movement.budget_key,
           adscripcion: movement.adscription
@@ -75,6 +77,7 @@ class MovementsController < ApplicationController
       rfc
       name
       start_date
+      place_type
       adscription
       current_position_desc
     ]
