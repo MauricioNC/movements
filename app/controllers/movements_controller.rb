@@ -2,6 +2,7 @@ class MovementsController < ApplicationController
   COLUMNS = {
     "rfc": "rfc",
     "nombre": "name",
+    "tipo_mov": "movement_type",
     "fecha_inicio": "start_date",
     "tipo_empleado": "place_type",
     "desc_puesto": "position_desc",
@@ -34,8 +35,10 @@ class MovementsController < ApplicationController
       recordsFiltered: filtered,
       data: movements.map do |movement|
         {
+          id: movement.id,
           rfc: movement.rfc,
           nombre: movement.name,
+          tipo_mov: movement.movement_type,
           fecha_inicio: movement.start_date&.strftime("%d/%m/%Y"),
           tipo_empleado: movement.place_type,
           desc_puesto: movement.position_desc,
@@ -44,6 +47,10 @@ class MovementsController < ApplicationController
         }
       end
     }
+  end
+
+  def show
+    @movement = Movement.find(params[:id])
   end
 
   private
@@ -76,6 +83,7 @@ class MovementsController < ApplicationController
     columns = %w[
       rfc
       name
+      movement_type
       start_date
       place_type
       adscription

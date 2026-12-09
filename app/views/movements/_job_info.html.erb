@@ -1,0 +1,39 @@
+<fieldset class="border border-gray-300 rounded p-4">
+  <legend>Datos laborles</legend>
+
+  <div>
+    <div>
+      <span class="text-gray-500 text-sm">Nombre del empleado</span>
+      <div><%= @movement.name %></div>
+    </div>
+
+    <div>
+      <div>
+        <span class="text-gray-500 text-sm">Adscripcion</span>
+        <div><%= @movement.adscription %></div>
+      </div>
+      <div>
+        <span class="text-gray-500 text-sm">Clave</span>
+        <div><%= @movement.resp_center_key %></div>
+      </div>
+    </div>
+
+    <div>
+      <div>
+        <span class="text-gray-500 text-sm">Clave presupuesal</span>
+        <div><%= @movement.budget_key %></div>
+      </div>
+    </div>
+
+    <div>
+      <div>
+        <span class="text-gray-500 text-sm">Codigo de puesto</span>
+        <div><%= @movement.position_code %></div>
+      </div>
+      <div>
+        <span class="text-gray-500 text-sm">Descripcion de puesto</span>
+        <div><%= @movement.position_desc %></div>
+      </div>
+    </div>
+  </div>
+</fieldset>

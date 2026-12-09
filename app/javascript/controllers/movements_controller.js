@@ -56,16 +56,27 @@ export default class extends Controller {
       },
       columnDefs: [
         {
-          targets: [2],
+          targets: [3],
           columnControl: {
             target: 1,
-            content: ['searchDateTime']
+            content: ['searchDateTime'] 
           }
         }
       ],
       columns: [
         { data: "rfc" },
         { data: "nombre" },
+        { 
+          data: "tipo_mov",
+          render: function (data, type, row) {
+            if (type !== "display") return data;
+
+            return `<a href="/movements/${row.id}"
+                      class="hover:underline cursor-pointer">
+                      ${data}
+                    </a>`;
+          }
+        },
         { data: "fecha_inicio" },
         { data: "tipo_empleado" },
         { data: "desc_puesto" },

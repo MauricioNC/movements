@@ -1,0 +1,39 @@
+<fieldset class="border border-gray-300 rounded p-4">
+  <legend>Último movimiento</legend>
+
+  <div>
+    <div>
+      <div>
+        <span class="text-gray-500 text-sm">Tipo de movimiento</span>
+        <div><%= @movement.movement_type %></div>
+      </div>
+      <div>
+        <span class="text-gray-500 text-sm">Tipo de empleado</span>
+        <div><%= @movement.employee_type %></div>
+      </div>
+    </div>
+
+    <div>
+      <span class="text-gray-500 text-sm">Tipo de cuenta</span>
+      <div><%= @movement.account_type %></div>
+    </div>
+
+    <div>
+      <div>
+        <span class="text-gray-500 text-sm">Tipo de movimiento</span>
+        <div><%= @movement.movement_type_number %></div>
+      </div>
+    </div>
+
+    <div>
+      <div>
+        <span class="text-gray-500 text-sm">Fecha de inicio</span>
+        <div><%= @movement.start_date.strftime("%d/%m/%Y") %></div>
+      </div>
+      <div>
+        <span class="text-gray-500 text-sm">Fecha de termino</span>
+        <div><%= "#{@movement.end_day}/#{@movement.end_month}/#{@movement.end_year}" %></div>
+      </div>
+    </div>
+  </div>
+</fieldset>
